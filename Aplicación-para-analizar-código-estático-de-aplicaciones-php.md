@@ -1,0 +1,1 @@
+Es una aplicación desarrollada en lenguaje de programación PHP, utizando el framework laravel,sirve para analizar el código estático de aplicaciones hechas en PHP, dando como resultado la evalaución de la metrica de complejidad y el atributo de calidad mantenibilidad.
